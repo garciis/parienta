@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>¡Feliz cumpleaños, Erika!</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Tarjeta interactiva de cumpleaños" />
+</head>
+<body>
+  <div class="page-bg"></div>
+  <main class="container">
+    <div class="card">
+      <div class="top">
+          <div class="hearts" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="heart"><path fill="currentColor" d="M12 21s-7.5-4.85-10-8.25C-1 6.75 4 2 7 5.5 9.5 8 12 9 12 9s2.5-1 5-3.5C20 2 25 6.75 22 12.75 19.5 17.15 12 21 12 21z"></path></svg>
+          </div>
+          <img id="imageTop" class="image-top hidden" alt="Foto de Érika" />
+          <h1 id="greeting">¡Feliz cumpleaños, Érika!</h1>
+          <p id="subtitle">Para Érika — con todo mi amor</p>
+        </div>
+
+
+      <div class="controls">
+        <input id="nameInput" type="text" placeholder="Escribe su nombre (ej. Laura)" value="Érika" />
+        <button id="surpriseBtn">Personalizar y sorprender</button>
+      </div>
+
+      <div class="media-controls">
+        <label class="file-label">Imagen/GIF 
+          <input id="imageInput" type="file" accept="image/*" />
+        </label>
+        <label class="file-label">Audio 
+          <input id="audioInput" type="file" accept="audio/*" />
+        </label>
+      </div>
+
+      <textarea id="messageInput" placeholder="Escribe un mensaje especial...">Bueno pues nuestro tu primer cumpleaños tesoro mío. Ya dentro de poquito va a hacer un año desde que hemos empezado a hablar y madre mía se me ha pasado volando. Hemos vivido cosas juntos aunque por desgracia generalmente más malas que buenas
+        pero bueno, lo importante es quedarnos con las buenas y las que nos quedan por vivir e intentar olvidar las malas. Eres una persona increíble y me alegro mucho de haberte conocido, espero que podamos seguir compartiendo momentos juntos y que este sea el primero de muchos cumpleaños que podamos celebrar juntos. Esta es mi primera cartita de cumpleaños y bueno en general para usted. Espero que le guste y que tenga un día maravilloso rodeada de las personas que la quieren. Feliz cumpleaños mi vida, te quiero mucho.
+        Como decias en una de las cartas que me has escrito, hay cosas en las que debemos trabajar, cambiar y mejorar, y yo estoy dispuesto a hacerlo por ti y por nosotros. Quiero ser la mejor versión de mí mismo para poder estar a tu lado y hacerte feliz. Sé que no soy perfecto, pero estoy dispuesto a aprender y crecer contigo. Gracias por ser paciente conmigo y por darme la oportunidad de demostrarte que puedo cambiar.
+         Te quiero mucho y espero que podamos seguir construyendo nuestra relación juntos. A veces las cosas no salen como esperamos, terminamos haciendonos daño mutuamente, pero eso no significa que no podamos aprender de nuestros errores y seguir adelante porque me parece a mi que esto merece la pena.
+         Despues de tantos meses juntos se que te quiero y te amo con todo mi corazón y que eres la persona con la que quiero estar. No me imaginé todo esto cuando empezamos a hablar jajajajaja pero me alegro que haya sido así.  Todo es nuevo para ti, para mí, para nosotros, y quiero que lo vivamos juntos
+         Eres mi niña, mi eucalipto, mi todo, mi guapita, mi pelirroja, mi amorch , mi amol, mi futura marida y más cosas jejejejejejeje. Espero que este sea el primero de muchos cumpleaños que podamos celebrar juntos. Cuidaremos nuestro ligar juntos siempre estoy seguro de ello. Te quiero mucho cerda. 
+         No se que me has hecho para que me gustes tanto la verdad, me tienes loco perdido aunque no lo parezca. Como la primera noche que pasamos juntos, sigues siendo la indicada y te elegiría una y otra vez. Eres increíble y me siento muy afortunado de tenerte en mi vida. Gracias por ser tú y por hacerme tan feliz. Te amo con todo mi corazón. Lo he dicho ya mucho aqui creo yo
+         Intento dar lo mejor de mi.... quiero hacerte feliz, quiero que confíes en mí, quiero hacerte correr en mi? jajajajajaj. Lo que unió Duki que no lo separé cuatro gilipolleces.... Estoy tan agradecido de tenerte conmigo y que eres lo mejor de mi 2025 top 1 top top top. Haremos de todo lo prometo viajes conciertos.... y lo que se nos ocurra.
+         Por cierto que mala que te vas en San Valentín con el otro al concierto de Lucho jajajajaja. Me has dejado solo ese día pobre de mi. Bueno ya me callo que si no esto va a ser un tocho enorme. En conclusión te quiero mucho mi vida y espero que tengas un cumpleaños increíble lleno de amor, risas y felicidad.  Eres la persona más especial en mi vida y estoy agradecido por cada momento que compartimos juntos. ¡Feliz cumpleaños otra vez, mi amor! 
+         Gracias por existir, por cuidarme, por agasajarme, por quererme, por amarme por todo. Voy a amarte como  a ti te gusta y te mereces. Te amo mi vida. UN BESAZO ENORME Y FELIZ CUMPLEAÑOS ERES LO MEJOR QUE ME HA PASADO NUNCA. (Estoy enamorado)</textarea>
+
+      </textarea>
+
+      <div style="display:flex;gap:8px;justify-content:center;margin-top:6px">
+        <button id="nicePhraseBtn" class="small">Generar frases bonitas</button>
+        <button id="editBtn" class="small">Editar mensaje</button>
+      </div>
+
+      <div class="actions">
+        <button id="playBtn">Reproducir sorpresa</button>
+        <button id="resetBtn">Reiniciar</button>
+      </div>
+
+      <div id="reveal" class="reveal hidden">
+        <img id="imagePreview" class="image-preview hidden" alt="Imagen de la sorpresa" />
+        <h2 id="revealedText"></h2>
+        <p id="customMessage"></p>
+        <audio id="audioPlayer" controls class="hidden"></audio>
+      </div>
+    </div>
+  </main>
+
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
